@@ -1,0 +1,11 @@
+# Rules
+- Build only what SPEC.md says. Do one TASKS.md phase at a time, then stop.
+- Reply briefly: files changed, command to verify, problems. No explanations unless asked.
+- Edit only the lines needed. Don't reprint or reread unchanged files.
+- Don't use the browser agent. I test the UI myself.
+- JavaScript (ES modules). No TypeScript, Redux, UI kits or extra libraries.
+- Server layers: routes -> controllers -> models, plus middleware and validators.
+- Client: pages, components, api (one fetch wrapper), context.
+- Files under about 150 lines, clear names, comments only for non-obvious reasons.
+- Never commit .env. Keep .env.example current.
+- A phase is done only when its check passes. Never claim a test passed without running it.
