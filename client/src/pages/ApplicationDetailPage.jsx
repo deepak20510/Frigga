@@ -21,6 +21,7 @@ export default function ApplicationDetailPage() {
   const [busy, setBusy] = useState(false);
 
   const load = useCallback(async () => {
+    setItem(null);
     setLoading(true);
     setError('');
     try {
